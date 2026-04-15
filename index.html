@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rysdyk Team</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+  background: url('https://images.unsplash.com/photo-1549719386-74dfcbf7dbed') no-repeat center center/cover;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.7);
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+  border-bottom: 2px solid #00aaff;
+}
+
+h1 {
+  color: #00aaff;
+  font-size: 40px;
+}
+
+h2 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(0,0,0,0.8);
+  border: 1px solid #00aaff;
+  border-radius: 12px;
+  margin: 15px;
+  padding: 20px;
+  width: 260px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  border-color: white;
+}
+
+.preco {
+  font-size: 28px;
+  color: #00aaff;
+  margin: 15px 0;
+}
+
+button {
+  background: #00aaff;
+  color: black;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: white;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #00aaff;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+  <h1>RYSDYK TEAM</h1>
+  <p>Muay Thai • Canoas - RS</p>
+</header>
+
+<h2>Planos</h2>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Plano Iniciante</h3>
+    <p class="preco">R$ 120</p>
+    <p>Acesso aos treinos básicos</p>
+    <button>Entrar</button>
+  </div>
+
+  <div class="card">
+    <h3>Plano Intermediário</h3>
+    <p class="preco">R$ 180</p>
+    <p>Treinos completos + evolução</p>
+    <button>Entrar</button>
+  </div>
+
+  <div class="card">
+    <h3>Plano Profissional</h3>
+    <p class="preco">R$ 250</p>
+    <p>Treino completo + acompanhamento</p>
+    <button>Entrar</button>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Rysdyk Team</p>
+</footer>
+
+</div>
+
+</body>
+</html>
